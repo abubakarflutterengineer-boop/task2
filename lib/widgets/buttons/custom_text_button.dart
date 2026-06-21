@@ -1,0 +1,12 @@
+import 'package:flutter/material.dart';
+
+class CustomTextButton extends StatelessWidget {
+  final Widget text;
+  final VoidCallback onPressed;
+  const CustomTextButton({super.key, required this.text, required this.onPressed});
+
+  @override
+  Widget build(BuildContext context) {
+    return TextButton(onPressed: onPressed, child: text);
+  }
+}
